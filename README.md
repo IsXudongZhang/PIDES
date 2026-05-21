@@ -5,6 +5,7 @@ Hydrogel-based electronic skin is transforming human–machine interaction, heal
 <p align="center">
   <img src="assets/pides.png" alt="PIDES framework" width="900"/>
 </p>
+
 ## News 🚩
 
 🌐 May 2026: The PIDES platform ([www.tj-gel.com](https://www.tj-gel.com)) officially went live, enabling no-code online access to our hydrogel design tools.
